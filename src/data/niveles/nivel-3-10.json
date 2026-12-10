@@ -1,0 +1,132 @@
+{
+  "id": "3-10",
+  "mundo": 3,
+  "nivel": 10,
+  "nombreMundo": "Núcleo Volcánico",
+  "titulo": "La gran meta",
+  "tema": "cielo",
+  "anchoMundo": 2742,
+  "altoMundo": 600,
+  "jugadorInicio": {
+    "x": 72,
+    "y": 496
+  },
+  "plataformas": [
+    {
+      "x": 160,
+      "y": 496,
+      "ancho": 317
+    },
+    {
+      "x": 593,
+      "y": 400,
+      "ancho": 87
+    },
+    {
+      "x": 811,
+      "y": 304,
+      "ancho": 84
+    },
+    {
+      "x": 1036,
+      "y": 208,
+      "ancho": 84
+    },
+    {
+      "x": 1256,
+      "y": 304,
+      "ancho": 84
+    },
+    {
+      "x": 1471,
+      "y": 400,
+      "ancho": 117
+    },
+    {
+      "x": 1729,
+      "y": 496,
+      "ancho": 257
+    },
+    {
+      "x": 2107,
+      "y": 400,
+      "ancho": 87
+    },
+    {
+      "x": 2345,
+      "y": 496,
+      "ancho": 257
+    }
+  ],
+  "enemigos": [
+    {
+      "x": 637,
+      "y": 400,
+      "minX": 610,
+      "maxX": 663,
+      "velocidad": 160
+    },
+    {
+      "x": 853,
+      "y": 304,
+      "minX": 828,
+      "maxX": 878,
+      "velocidad": 160
+    },
+    {
+      "x": 1298,
+      "y": 304,
+      "minX": 1273,
+      "maxX": 1323,
+      "velocidad": 160
+    },
+    {
+      "x": 1530,
+      "y": 400,
+      "minX": 1489,
+      "maxX": 1570,
+      "velocidad": 160
+    },
+    {
+      "x": 1858,
+      "y": 496,
+      "minX": 1747,
+      "maxX": 1968,
+      "velocidad": 160
+    }
+  ],
+  "monedas": [
+    {
+      "x": 637,
+      "y": 326
+    },
+    {
+      "x": 853,
+      "y": 230
+    },
+    {
+      "x": 1298,
+      "y": 230
+    },
+    {
+      "x": 1530,
+      "y": 326
+    },
+    {
+      "x": 2151,
+      "y": 326
+    }
+  ],
+  "meta": {
+    "x": 2561,
+    "y": 496
+  },
+  "jefe": {
+    "x": 2468,
+    "y": 496,
+    "vida": 7,
+    "tipo": "volcan",
+    "dialogoInicio": "Soy el Señor del Núcleo Volcánico. Ningún mortal llega hasta aquí con vida.",
+    "dialogoDerrota": "¡No puede ser! ¡El núcleo se apaga! ¡Mi poder se desvanece!"
+  }
+}

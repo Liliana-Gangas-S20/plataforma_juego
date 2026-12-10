@@ -1,0 +1,34 @@
+{
+  "id": "1-9",
+  "mundo": 1,
+  "nivel": 9,
+  "nombreMundo": "Bosque Esmeralda",
+  "titulo": "Sendero del guardián",
+  "tema": "pradera",
+  "anchoMundo": 3000,
+  "altoMundo": 600,
+  "jugadorInicio": { "x": 72, "y": 496 },
+  "plataformas": [
+    { "x": 150, "y": 496, "ancho": 440 },
+    { "x": 540, "y": 400, "ancho": 120 },
+    { "x": 770, "y": 304, "ancho": 110 },
+    { "x": 1010, "y": 400, "ancho": 240 },
+    { "x": 1350, "y": 496, "ancho": 320 },
+    { "x": 1760, "y": 400, "ancho": 110 },
+    { "x": 1980, "y": 304, "ancho": 100 },
+    { "x": 2200, "y": 400, "ancho": 130 },
+    { "x": 2460, "y": 496, "ancho": 400 }
+  ],
+  "enemigos": [
+    { "x": 800, "y": 304, "minX": 785, "maxX": 865, "velocidad": 110 },
+    { "x": 1450, "y": 496, "minX": 1375, "maxX": 1635, "velocidad": 130 },
+    { "x": 2030, "y": 304, "minX": 1985, "maxX": 2075, "velocidad": 140 },
+    { "x": 2550, "y": 496, "minX": 2480, "maxX": 2835, "velocidad": 150 }
+  ],
+  "monedas": [
+    { "x": 150, "y": 422 }, { "x": 540, "y": 326 }, { "x": 770, "y": 230 },
+    { "x": 1010, "y": 326 }, { "x": 1350, "y": 422 }, { "x": 1760, "y": 326 },
+    { "x": 1980, "y": 230 }, { "x": 2200, "y": 326 }, { "x": 2630, "y": 422 }
+  ],
+  "meta": { "x": 2790, "y": 496 }
+}

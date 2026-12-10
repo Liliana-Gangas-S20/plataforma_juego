@@ -1,0 +1,78 @@
+{
+  "id": "1-1",
+  "mundo": 1,
+  "nivel": 1,
+  "nombreMundo": "Bosque Esmeralda",
+  "titulo": "El claro",
+  "tema": "pradera",
+  "anchoMundo": 2050,
+  "altoMundo": 600,
+  "jugadorInicio": {
+    "x": 72,
+    "y": 496
+  },
+  "plataformas": [
+    {
+      "x": 0,
+      "y": 496,
+      "ancho": 300
+    },
+    {
+      "x": 256,
+      "y": 496,
+      "ancho": 512
+    },
+    {
+      "x": 672,
+      "y": 400,
+      "ancho": 192
+    },
+    {
+      "x": 1008,
+      "y": 496,
+      "ancho": 352
+    },
+    {
+      "x": 1344,
+      "y": 400,
+      "ancho": 192
+    },
+    {
+      "x": 1648,
+      "y": 496,
+      "ancho": 288
+    }
+  ],
+  "enemigos": [
+    {
+      "x": 1184,
+      "y": 496,
+      "minX": 1026,
+      "maxX": 1342,
+      "velocidad": 60
+    }
+  ],
+  "monedas": [
+    {
+      "x": 256,
+      "y": 422
+    },
+    {
+      "x": 672,
+      "y": 326
+    },
+    {
+      "x": 872,
+      "y": 422
+    },
+    {
+      "x": 1344,
+      "y": 326
+    }
+  ],
+  "meta": {
+    "x": 1720,
+    "y": 496
+  },
+  "pista": "Flechas o A D para moverte. W o flecha arriba para saltar."
+}

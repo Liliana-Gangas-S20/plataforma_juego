@@ -1,0 +1,33 @@
+{
+  "id": "1-4",
+  "mundo": 1,
+  "nivel": 4,
+  "nombreMundo": "Bosque Esmeralda",
+  "titulo": "Puente de raíces",
+  "tema": "pradera",
+  "anchoMundo": 2880,
+  "altoMundo": 600,
+  "jugadorInicio": { "x": 72, "y": 496 },
+  "plataformas": [
+    { "x": 150, "y": 496, "ancho": 360 },
+    { "x": 470, "y": 400, "ancho": 120 },
+    { "x": 680, "y": 400, "ancho": 220 },
+    { "x": 1010, "y": 304, "ancho": 130 },
+    { "x": 1260, "y": 400, "ancho": 260 },
+    { "x": 1600, "y": 496, "ancho": 180 },
+    { "x": 1910, "y": 400, "ancho": 130 },
+    { "x": 2220, "y": 304, "ancho": 160 },
+    { "x": 2520, "y": 496, "ancho": 280 }
+  ],
+  "enemigos": [
+    { "x": 720, "y": 400, "minX": 695, "maxX": 875, "velocidad": 70 },
+    { "x": 1370, "y": 400, "minX": 1285, "maxX": 1495, "velocidad": 80 },
+    { "x": 2300, "y": 304, "minX": 2240, "maxX": 2360, "velocidad": 95 }
+  ],
+  "monedas": [
+    { "x": 150, "y": 422 }, { "x": 470, "y": 326 }, { "x": 760, "y": 326 },
+    { "x": 1010, "y": 230 }, { "x": 1370, "y": 326 }, { "x": 1685, "y": 422 },
+    { "x": 1970, "y": 326 }, { "x": 2260, "y": 230 }, { "x": 2640, "y": 422 }
+  ],
+  "meta": { "x": 2640, "y": 496 }
+}

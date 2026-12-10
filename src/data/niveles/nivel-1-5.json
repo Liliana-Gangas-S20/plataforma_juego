@@ -1,0 +1,33 @@
+{
+  "id": "1-5",
+  "mundo": 1,
+  "nivel": 5,
+  "nombreMundo": "Bosque Esmeralda",
+  "titulo": "El salto del ciervo",
+  "tema": "pradera",
+  "anchoMundo": 2980,
+  "altoMundo": 600,
+  "jugadorInicio": { "x": 72, "y": 496 },
+  "plataformas": [
+    { "x": 150, "y": 496, "ancho": 240 },
+    { "x": 510, "y": 400, "ancho": 100 },
+    { "x": 800, "y": 304, "ancho": 100 },
+    { "x": 1100, "y": 400, "ancho": 110 },
+    { "x": 1380, "y": 496, "ancho": 240 },
+    { "x": 1740, "y": 400, "ancho": 100 },
+    { "x": 2020, "y": 304, "ancho": 100 },
+    { "x": 2300, "y": 400, "ancho": 120 },
+    { "x": 2630, "y": 496, "ancho": 300 }
+  ],
+  "enemigos": [
+    { "x": 850, "y": 304, "minX": 805, "maxX": 895, "velocidad": 75 },
+    { "x": 1510, "y": 496, "minX": 1400, "maxX": 1600, "velocidad": 90 },
+    { "x": 2360, "y": 400, "minX": 2310, "maxX": 2410, "velocidad": 105 }
+  ],
+  "monedas": [
+    { "x": 150, "y": 422 }, { "x": 510, "y": 326 }, { "x": 800, "y": 230 },
+    { "x": 1100, "y": 326 }, { "x": 1380, "y": 422 }, { "x": 1740, "y": 326 },
+    { "x": 2020, "y": 230 }, { "x": 2300, "y": 326 }, { "x": 2790, "y": 422 }
+  ],
+  "meta": { "x": 2790, "y": 496 }
+}

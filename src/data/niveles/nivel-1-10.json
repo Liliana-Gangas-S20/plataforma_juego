@@ -1,0 +1,46 @@
+{
+  "id": "1-10",
+  "mundo": 1,
+  "nivel": 10,
+  "nombreMundo": "Bosque Esmeralda",
+  "titulo": "Salida del bosque",
+  "tema": "pradera",
+  "anchoMundo": 3800,
+  "altoMundo": 600,
+  "jugadorInicio": { "x": 72, "y": 496 },
+  "plataformas": [
+    { "x": 160, "y": 496, "ancho": 320 },
+    { "x": 420, "y": 400, "ancho": 120 },
+    { "x": 690, "y": 304, "ancho": 120 },
+    { "x": 960, "y": 208, "ancho": 140 },
+    { "x": 1230, "y": 304, "ancho": 120 },
+    { "x": 1500, "y": 400, "ancho": 120 },
+    { "x": 1770, "y": 496, "ancho": 160 },
+    { "x": 2040, "y": 400, "ancho": 120 },
+    { "x": 2310, "y": 304, "ancho": 140 },
+    { "x": 2580, "y": 208, "ancho": 120 },
+    { "x": 2850, "y": 304, "ancho": 140 },
+    { "x": 2940, "y": 400, "ancho": 680 }
+  ],
+  "enemigos": [
+    { "x": 1030, "y": 208, "minX": 975, "maxX": 1085, "velocidad": 120 },
+    { "x": 1850, "y": 496, "minX": 1788, "maxX": 1912, "velocidad": 135 },
+    { "x": 2640, "y": 208, "minX": 2590, "maxX": 2690, "velocidad": 145 },
+    { "x": 2920, "y": 304, "minX": 2865, "maxX": 2975, "velocidad": 150 }
+  ],
+  "monedas": [
+    { "x": 160, "y": 422 }, { "x": 420, "y": 326 }, { "x": 690, "y": 230 },
+    { "x": 960, "y": 134 }, { "x": 1230, "y": 230 }, { "x": 1500, "y": 326 },
+    { "x": 1770, "y": 422 }, { "x": 2040, "y": 326 }, { "x": 2310, "y": 230 },
+    { "x": 2580, "y": 134 }, { "x": 2850, "y": 230 }
+  ],
+  "meta": { "x": 3320, "y": 400 },
+  "jefe": {
+    "x": 3000,
+    "y": 400,
+    "vida": 5,
+    "tipo": "bosque",
+    "dialogoInicio": "¡Eres demasiado débil para pasar, pequeño saltarín! El Bosque Esmeralda es mi dominio.",
+    "dialogoDerrota": "Imposible... ¡Has derrotado al Guardián del Bosque! Pero esto es solo el comienzo..."
+  }
+}

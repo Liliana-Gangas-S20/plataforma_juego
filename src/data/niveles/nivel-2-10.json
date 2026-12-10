@@ -1,0 +1,141 @@
+{
+  "id": "2-10",
+  "mundo": 2,
+  "nivel": 10,
+  "nombreMundo": "Cumbres Heladas",
+  "titulo": "Salida de las cumbres",
+  "tema": "cueva",
+  "anchoMundo": 2860,
+  "altoMundo": 600,
+  "jugadorInicio": {
+    "x": 72,
+    "y": 496
+  },
+  "plataformas": [
+    {
+      "x": 160,
+      "y": 496,
+      "ancho": 332
+    },
+    {
+      "x": 597,
+      "y": 400,
+      "ancho": 102
+    },
+    {
+      "x": 819,
+      "y": 304,
+      "ancho": 84
+    },
+    {
+      "x": 1033,
+      "y": 208,
+      "ancho": 84
+    },
+    {
+      "x": 1237,
+      "y": 304,
+      "ancho": 84
+    },
+    {
+      "x": 1446,
+      "y": 400,
+      "ancho": 84
+    },
+    {
+      "x": 1660,
+      "y": 304,
+      "ancho": 112
+    },
+    {
+      "x": 1887,
+      "y": 400,
+      "ancho": 84
+    },
+    {
+      "x": 2091,
+      "y": 496,
+      "ancho": 152
+    },
+    {
+      "x": 2388,
+      "y": 496,
+      "ancho": 332
+    }
+  ],
+  "enemigos": [
+    {
+      "x": 648,
+      "y": 400,
+      "minX": 615,
+      "maxX": 681,
+      "velocidad": 129
+    },
+    {
+      "x": 1075,
+      "y": 208,
+      "minX": 1050,
+      "maxX": 1100,
+      "velocidad": 129
+    },
+    {
+      "x": 1279,
+      "y": 304,
+      "minX": 1254,
+      "maxX": 1304,
+      "velocidad": 129
+    },
+    {
+      "x": 1716,
+      "y": 304,
+      "minX": 1678,
+      "maxX": 1754,
+      "velocidad": 129
+    },
+    {
+      "x": 1929,
+      "y": 400,
+      "minX": 1904,
+      "maxX": 1954,
+      "velocidad": 129
+    }
+  ],
+  "monedas": [
+    {
+      "x": 326,
+      "y": 422
+    },
+    {
+      "x": 648,
+      "y": 326
+    },
+    {
+      "x": 1075,
+      "y": 134
+    },
+    {
+      "x": 1279,
+      "y": 230
+    },
+    {
+      "x": 1716,
+      "y": 230
+    },
+    {
+      "x": 1929,
+      "y": 326
+    }
+  ],
+  "meta": {
+    "x": 2667,
+    "y": 496
+  },
+  "jefe": {
+    "x": 2547,
+    "y": 496,
+    "vida": 6,
+    "tipo": "hielo",
+    "dialogoInicio": "El hielo nunca perdona. Te congelaré hasta que te rindas, intruso.",
+    "dialogoDerrota": "El hielo se rompe... ¿Lograrás alcanzar el volcán?"
+  }
+}
